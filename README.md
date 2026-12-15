@@ -39,3 +39,5 @@ The remotesqlite/TomcatStart is a test application with an embedded Tomcat. This
 
 The result looks like this in function:
 ![DBeaver chinook](https://halatig.github.io/remotesqlite/dbeaver-chinook.jpg)
+
+[Project page](https://github.com/halatig/remotesqlite)
